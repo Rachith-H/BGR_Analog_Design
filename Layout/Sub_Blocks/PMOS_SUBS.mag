@@ -1,0 +1,42 @@
+magic
+tech sky130A
+timestamp 1794034516
+<< error_p >>
+rect -33 700 233 733
+rect -33 0 0 700
+rect 200 0 233 700
+rect -33 -33 233 0
+<< mvnsubdiff >>
+rect 0 680 200 700
+rect 0 20 20 680
+rect 180 20 200 680
+rect 0 0 200 20
+<< mvnsubdiffcont >>
+rect 20 20 180 680
+<< locali >>
+rect 0 680 200 700
+rect 0 20 20 680
+rect 180 20 200 680
+rect 0 0 200 20
+<< viali >>
+rect 20 20 180 680
+<< metal1 >>
+rect 0 680 200 700
+rect 0 20 20 680
+rect 180 20 200 680
+rect 0 0 200 20
+<< via1 >>
+rect 20 20 180 680
+<< metal2 >>
+rect 0 680 200 700
+rect 0 20 20 680
+rect 180 20 200 680
+rect 0 0 200 20
+<< via2 >>
+rect 20 20 180 680
+<< metal3 >>
+rect 0 680 200 700
+rect 0 20 20 680
+rect 180 20 200 680
+rect 0 0 200 20
+<< end >>

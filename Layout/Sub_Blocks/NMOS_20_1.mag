@@ -1,0 +1,12 @@
+magic
+tech sky130A
+timestamp 1793946995
+<< mvnmos >>
+rect -350 100 -250 2100
+<< mvndiff >>
+rect -400 100 -350 2100
+rect -250 100 -200 2100
+<< poly >>
+rect -350 2100 -250 2150
+rect -350 50 -250 100
+<< end >>

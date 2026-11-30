@@ -1,0 +1,9 @@
+magic
+tech sky130A
+timestamp 1796022720
+<< xpolycontact >>
+rect -220 -10 0 45
+rect 3790 -10 4010 45
+<< xpolyres >>
+rect 0 0 3790 35
+<< end >>
