@@ -2,7 +2,7 @@
 
 A 1.2 V bandgap voltage reference with an enable input, designed in the open-source **Sky130** process. The project covers schematic, simulation, layout, post-layout simulation, DRC and LVS.
 
-- **Output:** ~1.2 V at 3.3 V supply, with an enable input
+- **Output:** ~1.2 V reference voltage at a supply of 3.3 V , with an enable input
 - **Temperature range:** -40 °C to 140 °C
 - **DRC:** 0 errors
 - **LVS:** clean
