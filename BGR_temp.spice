@@ -1,0 +1,56 @@
+** sch_path: /home/rachith/MyProjects/Sky130_proj/BGR/sims/BGR_sky130.sch
+**.subckt BGR_sky130
+XM9 A C vdd vdd sky130_fd_pr__pfet_g5v0d10v5 L=5 W=20 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1
+XM5 A A B 0 sky130_fd_pr__nfet_g5v0d10v5 L=5 W=20 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1
+XM1 C C vdd vdd sky130_fd_pr__pfet_g5v0d10v5 L=5 W=20 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1
+XM2 C A D 0 sky130_fd_pr__nfet_g5v0d10v5 L=5 W=20 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1
+XM3 H C vdd vdd sky130_fd_pr__pfet_g5v0d10v5 L=5 W=20 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1
+XM4 H En Vz 0 sky130_fd_pr__nfet_g5v0d10v5 L=5 W=20 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1
+XM6 B En Vx 0 sky130_fd_pr__nfet_g5v0d10v5 L=5 W=20 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1
+XM7 D En Vy 0 sky130_fd_pr__nfet_g5v0d10v5 L=5 W=20 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1
+R1 J E 24K
+XM8 K En G 0 sky130_fd_pr__nfet_g5v0d10v5 L=5 W=20 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1
+XM10 C G 0 0 sky130_fd_pr__nfet_g5v0d10v5 L=5 W=20 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1
+XM11 G A 0 0 sky130_fd_pr__nfet_g5v0d10v5 L=1 W=20 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1
+V1 Vw K 0
+V2 Vx I 0
+V3 Vy J 0
+R2 Vref F 216K
+V4 Vz Vref 0
+R3 vdd Vw 100K
+Rl Vref 0 100000000
+V5 En 0 3.3
+V6 vdd 0 3.3
+XQ1 0 0 I sky130_fd_pr__pnp_05v5_W3p40L3p40 m=1 mult=1
+XQ2 0 0 E sky130_fd_pr__pnp_05v5_W3p40L3p40 m=8 mult=8
+XQ3 0 0 F sky130_fd_pr__pnp_05v5_W3p40L3p40 m=1 mult=1
+**** begin user architecture code
+
+** opencircuitdesign pdks install
+.lib /home/rachith/.ciel/sky130A/libs.tech/combined/sky130.lib.spice tt
+
+.dc temp -40 140 0.1
+.control
+run
+plot v(F)
+plot v(Vref,F)
+plot v(F) v(vref,F) v(vref)
+plot v(Vref)
+.endc
+
+
+
+**** end user architecture code
+**.ends
+.end
