@@ -165,4 +165,10 @@ Files: [layout netlist](Files/BGR_layout_LVS.spice) | [schematic netlist](Files/
 
 ---
 
-**Author:** Rachith H  |  GitHub: [Rachith-H](https://github.com/Rachith-H)
+### Resource
+
+This project was built while following the [VSD Intern - Analog Bandgap Reference design using Sky130](https://www.udemy.com/share/104t0S3@aFnuPlIr4CZcLLj8bT8myCrIiYNnzkMrMTbzpzmTeB9fkgioKuRxS4ZM9uLuzO77Lw==/) course on Udemy by **VSD (VLSI System Design)**.  
+
+The reference architecture and the working principle follow that course. 
+
+![u](Images/Certificate.jpg)
