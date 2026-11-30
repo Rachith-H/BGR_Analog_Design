@@ -1,0 +1,471 @@
+magic
+tech sky130A
+timestamp 1796027113
+<< nwell >>
+rect 850 2400 3550 3750
+<< mvndiffc >>
+rect -940 -2840 -910 -2810
+rect -790 -2840 -760 -2810
+<< poly >>
+rect 1050 200 1550 300
+rect 1950 200 2450 300
+rect 2850 200 3350 300
+rect 1050 190 3350 200
+rect 1050 180 2470 190
+rect 1050 160 1060 180
+rect 1110 160 2470 180
+rect 2530 160 3350 190
+rect 1050 150 3350 160
+rect -550 -600 4750 -500
+rect -550 -800 -100 -600
+rect 1850 -800 2350 -600
+rect 3450 -800 3950 -600
+rect 4300 -800 4750 -600
+rect -900 -3250 -800 -2900
+rect 250 -3010 750 -2900
+rect 250 -3050 260 -3010
+rect 290 -3050 750 -3010
+rect 250 -3060 750 -3050
+rect 1050 -2970 1550 -2900
+rect 1050 -3030 1060 -2970
+rect 1120 -3030 1550 -2970
+rect 1050 -3250 1550 -3030
+rect 2650 -3250 3150 -2900
+rect -900 -3350 3150 -3250
+<< polycont >>
+rect 1060 160 1110 180
+rect 2470 160 2530 190
+rect 260 -3050 290 -3010
+rect 1060 -3030 1120 -2970
+<< locali >>
+rect -40 2130 20 2140
+rect -40 1930 -30 2130
+rect 10 1930 20 2130
+rect -40 1920 20 1930
+rect 2460 190 2540 200
+rect 1050 180 1120 190
+rect -40 160 20 170
+rect -40 -40 -30 160
+rect 10 -40 20 160
+rect 1050 160 1060 180
+rect 1110 160 1120 180
+rect 1050 150 1120 160
+rect 2460 160 2470 190
+rect 2530 160 2540 190
+rect 2460 150 2540 160
+rect -40 -50 20 -40
+rect 5135 -1090 5190 -1080
+rect 5135 -1290 5140 -1090
+rect 5185 -1290 5190 -1090
+rect 5135 -1300 5190 -1290
+rect -950 -2810 -900 -2800
+rect -950 -2840 -940 -2810
+rect -910 -2840 -900 -2810
+rect -950 -2850 -900 -2840
+rect -800 -2810 -750 -2800
+rect -800 -2840 -790 -2810
+rect -760 -2840 -750 -2810
+rect -800 -2850 -750 -2840
+rect 1050 -2970 1130 -2960
+rect 250 -3010 300 -3000
+rect 250 -3050 260 -3010
+rect 290 -3050 300 -3010
+rect 1050 -3030 1060 -2970
+rect 1120 -3030 1130 -2970
+rect 1050 -3040 1130 -3030
+rect 3980 -3040 4035 -3030
+rect 250 -3060 300 -3050
+rect 3980 -3235 3990 -3040
+rect 4025 -3235 4035 -3040
+rect 3980 -3250 4035 -3235
+rect 3980 -3680 4035 -3670
+rect 3980 -3880 3990 -3680
+rect 4025 -3880 4035 -3680
+rect 3980 -3890 4035 -3880
+rect 1380 -4650 1590 -4570
+rect 2130 -4650 2340 -4570
+rect 2880 -4650 3090 -4570
+rect 3630 -4650 3840 -4570
+rect 4380 -4650 4590 -4570
+rect 550 -4700 4800 -4650
+rect 550 -4900 600 -4700
+rect 750 -4900 4800 -4700
+rect 550 -4950 4800 -4900
+rect 1390 -5010 1600 -4950
+rect 2140 -5010 2350 -4950
+rect 2890 -5010 3100 -4950
+rect 3640 -5010 3850 -4950
+rect 4390 -5010 4600 -4950
+rect 5131 -5100 5186 -5090
+rect 5131 -5300 5141 -5100
+rect 5176 -5300 5186 -5100
+rect 5131 -5310 5186 -5300
+<< viali >>
+rect -30 1930 10 2130
+rect -30 -40 10 160
+rect 1060 160 1110 180
+rect 2470 160 2530 190
+rect 5140 -1290 5185 -1090
+rect -940 -2840 -910 -2810
+rect -790 -2840 -760 -2810
+rect 260 -3050 290 -3010
+rect 1060 -3030 1120 -2970
+rect 3990 -3235 4025 -3040
+rect 3990 -3880 4025 -3680
+rect 600 -4900 750 -4700
+rect 5141 -5300 5176 -5100
+<< metal1 >>
+rect -40 2130 20 2960
+rect 960 2250 1040 2960
+rect 1860 2250 1940 2960
+rect 2760 2240 2840 2960
+rect -40 1930 -30 2130
+rect 10 1930 20 2130
+rect -40 1920 20 1930
+rect 1050 180 1120 190
+rect -40 160 20 170
+rect -40 -40 -30 160
+rect 10 -40 20 160
+rect 1050 160 1060 180
+rect 1110 160 1120 180
+rect 1050 40 1120 160
+rect -40 -850 20 -40
+rect 160 0 1120 40
+rect -40 -900 30 -850
+rect 160 -880 230 0
+rect 1560 -190 1640 330
+rect 960 -240 1640 -190
+rect 2460 190 2540 320
+rect 2460 160 2470 190
+rect 2530 160 2540 190
+rect 2460 -200 2540 160
+rect 3370 -170 3440 350
+rect 960 -870 1040 -240
+rect 2460 -250 2630 -200
+rect 3370 -220 4230 -170
+rect 2560 -870 2630 -250
+rect 4160 -880 4230 -220
+rect 4810 -940 5180 -860
+rect 5135 -1080 5180 -940
+rect 5135 -1090 5190 -1080
+rect 5135 -1290 5140 -1090
+rect 5185 -1290 5190 -1090
+rect 5135 -1300 5190 -1290
+rect -950 -2810 -900 -2800
+rect -950 -2840 -940 -2810
+rect -910 -2840 -900 -2810
+rect -950 -2850 -900 -2840
+rect -800 -2810 -600 -2800
+rect -800 -2840 -790 -2810
+rect -760 -2840 -560 -2810
+rect -800 -2850 -560 -2840
+rect -940 -5750 -910 -2850
+rect -640 -3010 -560 -2850
+rect 250 -3010 300 -3000
+rect -640 -3050 260 -3010
+rect 290 -3050 300 -3010
+rect 250 -3060 300 -3050
+rect 760 -4480 840 -2820
+rect 960 -2960 1040 -2820
+rect 1620 -2840 1770 -2760
+rect 960 -2970 1130 -2960
+rect 960 -3030 1060 -2970
+rect 1120 -3030 1130 -2970
+rect 960 -3040 1130 -3030
+rect 2360 -3700 2440 -2810
+rect 3230 -2840 3370 -2760
+rect 3980 -3040 4035 -2820
+rect 3980 -3235 3990 -3040
+rect 4025 -3235 4035 -3040
+rect 3980 -3250 4035 -3235
+rect 1340 -3760 2440 -3700
+rect 3600 -3680 4035 -3670
+rect 1340 -4230 1630 -3760
+rect 3600 -3880 3990 -3680
+rect 4025 -3880 4035 -3680
+rect 3600 -3890 4035 -3880
+rect 3600 -4220 3870 -3890
+rect 3600 -4230 4370 -4220
+rect 600 -4570 840 -4480
+rect 2340 -4470 2880 -4230
+rect 3090 -4470 3630 -4230
+rect 2340 -4510 3630 -4470
+rect 3860 -4510 4370 -4230
+rect 600 -4650 760 -4570
+rect 550 -4700 800 -4650
+rect 550 -4900 600 -4700
+rect 750 -4900 800 -4700
+rect 550 -5750 800 -4900
+rect 2840 -5070 3130 -4510
+rect 1600 -5360 2140 -5070
+rect 2350 -5080 3650 -5070
+rect 2350 -5360 2890 -5080
+rect 3110 -5360 3650 -5080
+rect 5131 -5100 5186 -5090
+rect 4610 -5300 5141 -5100
+rect 5176 -5300 5186 -5100
+rect 5131 -5310 5186 -5300
+rect -1410 -6590 5770 -5750
+<< metal3 >>
+rect -1410 2900 5770 3800
+use NMOS2MET1  NMOS2MET1_0 ~/MyProjects/Sky130_proj/BGR/layout/blocks
+timestamp 1793963397
+transform 1 0 950 0 1 -950
+box 0 0 100 100
+use NMOS2MET1  NMOS2MET1_1
+timestamp 1793963397
+transform 1 0 4150 0 1 -950
+box 0 0 100 100
+use NMOS2MET1  NMOS2MET1_2
+timestamp 1793963397
+transform 1 0 2550 0 1 -950
+box 0 0 100 100
+use NMOS2MET1  NMOS2MET1_3
+timestamp 1793963397
+transform 1 0 3150 0 1 -2850
+box 0 0 100 100
+use NMOS2MET1  NMOS2MET1_4
+timestamp 1793963397
+transform 1 0 3350 0 1 -2850
+box 0 0 100 100
+use NMOS2MET1  NMOS2MET1_5
+timestamp 1793963397
+transform 1 0 1550 0 1 -2850
+box 0 0 100 100
+use NMOS2MET1  NMOS2MET1_6
+timestamp 1793963397
+transform 1 0 1750 0 1 -2850
+box 0 0 100 100
+use NMOS2MET1  NMOS2MET1_7
+timestamp 1793963397
+transform 1 0 -650 0 1 -2850
+box 0 0 100 100
+use NMOS2MET1  NMOS2MET1_8
+timestamp 1793963397
+transform 1 0 150 0 1 -950
+box 0 0 100 100
+use NMOS2MET1  NMOS2MET1_9
+timestamp 1793963397
+transform 1 0 -50 0 1 -950
+box 0 0 100 100
+use NMOS2MET1  NMOS2MET1_10
+timestamp 1793963397
+transform 1 0 3950 0 1 -2850
+box 0 0 100 100
+use NMOS2MET1  NMOS2MET1_11
+timestamp 1793963397
+transform 1 0 4750 0 1 -950
+box 0 0 100 100
+use NMOS2MET1  NMOS2MET1_12
+timestamp 1793963397
+transform 1 0 2350 0 1 -2850
+box 0 0 100 100
+use NMOS2MET1  NMOS2MET1_13
+timestamp 1793963397
+transform 1 0 750 0 1 -2850
+box 0 0 100 100
+use NMOS2MET1  NMOS2MET1_14
+timestamp 1793963397
+transform 1 0 950 0 1 -2850
+box 0 0 100 100
+use NMOS_20_1  NMOS_20_1_0 ~/MyProjects/Sky130_proj/BGR/layout/blocks
+timestamp 1793946995
+transform 1 0 -550 0 1 -2950
+box -400 50 -200 2150
+use NMOS_20_5  NMOS_20_5_0 ~/MyProjects/Sky130_proj/BGR/layout/blocks
+timestamp 1793946747
+transform 1 0 -550 0 1 -2850
+box -100 -50 600 2050
+use NMOS_20_5  NMOS_20_5_1
+timestamp 1793946747
+transform 1 0 250 0 1 -2850
+box -100 -50 600 2050
+use NMOS_20_5  NMOS_20_5_2
+timestamp 1793946747
+transform 1 0 1050 0 1 -2850
+box -100 -50 600 2050
+use NMOS_20_5  NMOS_20_5_3
+timestamp 1793946747
+transform 1 0 1850 0 1 -2850
+box -100 -50 600 2050
+use NMOS_20_5  NMOS_20_5_4
+timestamp 1793946747
+transform 1 0 2650 0 1 -2850
+box -100 -50 600 2050
+use NMOS_20_5  NMOS_20_5_5
+timestamp 1793946747
+transform 1 0 3450 0 1 -2850
+box -100 -50 600 2050
+use NMOS_20_5  NMOS_20_5_6
+timestamp 1793946747
+transform 1 0 4250 0 1 -2850
+box -100 -50 600 2050
+use NMOS_SUBS  NMOS_SUBS_0 ~/MyProjects/Sky130_proj/BGR/layout/blocks
+timestamp 1793964104
+transform 1 0 -1100 0 1 -6500
+box 0 0 200 700
+use NMOS_SUBS  NMOS_SUBS_1
+timestamp 1793964104
+transform 1 0 -80 0 1 -6500
+box 0 0 200 700
+use NMOS_SUBS  NMOS_SUBS_2
+timestamp 1793964104
+transform 1 0 760 0 1 -6500
+box 0 0 200 700
+use NMOS_SUBS  NMOS_SUBS_3
+timestamp 1793964104
+transform 1 0 1790 0 1 -6500
+box 0 0 200 700
+use NMOS_SUBS  NMOS_SUBS_4
+timestamp 1793964104
+transform 1 0 2720 0 1 -6500
+box 0 0 200 700
+use NMOS_SUBS  NMOS_SUBS_5
+timestamp 1793964104
+transform 1 0 3670 0 1 -6500
+box 0 0 200 700
+use NMOS_SUBS  NMOS_SUBS_6
+timestamp 1793964104
+transform 1 0 4490 0 1 -6500
+box 0 0 200 700
+use NMOS_SUBS  NMOS_SUBS_7
+timestamp 1793964104
+transform 1 0 5240 0 1 -6500
+box 0 0 200 700
+use PMOS2MET1  PMOS2MET1_0 ~/MyProjects/Sky130_proj/BGR/layout/blocks
+timestamp 1793963172
+transform 1 0 950 0 1 2200
+box 0 0 100 100
+use PMOS2MET1  PMOS2MET1_1
+timestamp 1793963172
+transform 1 0 1850 0 1 2200
+box 0 0 100 100
+use PMOS2MET1  PMOS2MET1_2
+timestamp 1793963172
+transform 1 0 2750 0 1 2200
+box 0 0 100 100
+use PMOS2MET1  PMOS2MET1_3
+timestamp 1793963172
+transform 1 0 1550 0 1 300
+box 0 0 100 100
+use PMOS2MET1  PMOS2MET1_4
+timestamp 1793963172
+transform 1 0 2450 0 1 300
+box 0 0 100 100
+use PMOS2MET1  PMOS2MET1_5
+timestamp 1793963172
+transform 1 0 3350 0 1 300
+box 0 0 100 100
+use PMOS_20_5  PMOS_20_5_0 ~/MyProjects/Sky130_proj/BGR/layout/blocks
+timestamp 1793946041
+transform 1 0 1050 0 1 300
+box -200 -100 700 2100
+use PMOS_20_5  PMOS_20_5_1
+timestamp 1793946041
+transform 1 0 1950 0 1 300
+box -200 -100 700 2100
+use PMOS_20_5  PMOS_20_5_2
+timestamp 1793946041
+transform 1 0 2850 0 1 300
+box -200 -100 700 2100
+use PMOS_SUBS  PMOS_SUBS_0 ~/MyProjects/Sky130_proj/BGR/layout/blocks
+timestamp 1794034516
+transform 1 0 1383 0 1 2983
+box -33 -33 233 733
+use PMOS_SUBS  PMOS_SUBS_1
+timestamp 1794034516
+transform 1 0 2233 0 1 2983
+box -33 -33 233 733
+use PMOS_SUBS  PMOS_SUBS_2
+timestamp 1794034516
+transform 1 0 3133 0 1 2983
+box -33 -33 233 733
+use RES_24K  RES_24K_0 ~/MyProjects/Sky130_proj/BGR/layout/blocks
+timestamp 1793952508
+transform 0 -1 4025 1 0 -3670
+box -220 -10 640 45
+use RES_100K  RES_100K_0 ~/MyProjects/Sky130_proj/BGR/layout/blocks
+timestamp 1793949101
+transform 0 -1 9 1 0 171
+box -220 -10 1970 45
+use RES_216K  RES_216K_0 ~/MyProjects/Sky130_proj/BGR/layout/blocks
+timestamp 1796022720
+transform 0 -1 5179 1 0 -5090
+box -220 -10 4010 45
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40  sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0 ~/MyProjects/Sky130_proj/BGR/layout/blocks
+timestamp 1723858470
+transform 1 0 1900 0 1 -4700
+box 0 0 670 670
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40  sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1
+timestamp 1723858470
+transform 1 0 2650 0 1 -4700
+box 0 0 670 670
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40  sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_2
+timestamp 1723858470
+transform 1 0 3400 0 1 -4700
+box 0 0 670 670
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40  sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_3
+timestamp 1723858470
+transform 1 0 4150 0 1 -4700
+box 0 0 670 670
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40  sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4
+timestamp 1723858470
+transform 1 0 1150 0 1 -4700
+box 0 0 670 670
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40  sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5
+timestamp 1723858470
+transform 1 0 1150 0 1 -5550
+box 0 0 670 670
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40  sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_6
+timestamp 1723858470
+transform 1 0 1900 0 1 -5550
+box 0 0 670 670
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40  sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7
+timestamp 1723858470
+transform 1 0 2650 0 1 -5550
+box 0 0 670 670
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40  sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8
+timestamp 1723858470
+transform 1 0 3400 0 1 -5550
+box 0 0 670 670
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40  sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9
+timestamp 1723858470
+transform 1 0 4150 0 1 -5550
+box 0 0 670 670
+use VDD_CONT  VDD_CONT_0 ~/MyProjects/Sky130_proj/BGR/layout/blocks
+timestamp 1793964387
+transform 1 0 950 0 1 2950
+box 0 0 200 700
+use VDD_CONT  VDD_CONT_1
+timestamp 1793964387
+transform 1 0 1800 0 1 2950
+box 0 0 200 700
+use VDD_CONT  VDD_CONT_2
+timestamp 1793964387
+transform 1 0 2700 0 1 2950
+box 0 0 200 700
+use VDD_CONT  VDD_CONT_3
+timestamp 1793964387
+transform 1 0 -150 0 1 2950
+box 0 0 200 700
+<< labels >>
+flabel space 1150 1150 1450 1400 0 FreeSans 1600 0 0 0 XM9
+flabel space 2050 1100 2350 1350 0 FreeSans 1600 0 0 0 XM1
+flabel space 2950 1100 3250 1350 0 FreeSans 1600 0 0 0 XM3
+flabel space -450 -2050 -150 -1800 0 FreeSans 1600 0 0 0 XM8
+flabel space 350 -2050 650 -1800 0 FreeSans 1600 0 0 0 XM10
+flabel space 1150 -2100 1450 -1850 0 FreeSans 1600 0 0 0 XM5
+flabel space 1950 -2100 2250 -1850 0 FreeSans 1600 0 0 0 XM6
+flabel space 2750 -2100 3050 -1850 0 FreeSans 1600 0 0 0 XM2
+flabel space 3550 -2100 3850 -1850 0 FreeSans 1600 0 0 0 XM7
+flabel space 4350 -2150 4650 -1900 0 FreeSans 1600 0 0 0 XM4
+flabel space -900 -2150 -800 -2050 0 FreeSans 400 0 0 0 XM11
+flabel metal3 4000 3300 4000 3300 0 FreeSans 1600 0 0 0 VDD
+port 1 nsew
+flabel poly 2014 -686 2134 -576 0 FreeSans 800 0 0 0 En
+port 3 nsew
+flabel metal1 4962 -923 5030 -875 0 FreeSans 1600 0 0 0 Vref
+port 5 nsew
+flabel metal1 2262 -6251 2373 -6140 0 FreeSans 1600 0 0 0 GND
+port 7 nsew
+<< end >>
