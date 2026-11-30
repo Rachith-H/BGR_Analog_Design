@@ -1,0 +1,482 @@
+timestamp 1796027113
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use NMOS2MET1 NMOS2MET1_7 1 0 -1300 0 1 -5700
+use NMOS_20_1 NMOS_20_1_0 1 0 -1100 0 1 -5900
+use NMOS_20_5 NMOS_20_5_0 1 0 -1100 0 1 -5700
+use NMOS_SUBS NMOS_SUBS_0 1 0 -2200 0 1 -13000
+use NMOS_20_5 NMOS_20_5_1 1 0 500 0 1 -5700
+use NMOS_SUBS NMOS_SUBS_1 1 0 -160 0 1 -13000
+use NMOS2MET1 NMOS2MET1_5 1 0 3100 0 1 -5700
+use NMOS2MET1 NMOS2MET1_13 1 0 1500 0 1 -5700
+use NMOS2MET1 NMOS2MET1_14 1 0 1900 0 1 -5700
+use NMOS_20_5 NMOS_20_5_2 1 0 2100 0 1 -5700
+use NMOS_SUBS NMOS_SUBS_2 1 0 1520 0 1 -13000
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4 1 0 2300 0 1 -9400
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5 1 0 2300 0 1 -11100
+use NMOS2MET1 NMOS2MET1_6 1 0 3500 0 1 -5700
+use NMOS2MET1 NMOS2MET1_12 1 0 4700 0 1 -5700
+use NMOS_20_5 NMOS_20_5_3 1 0 3700 0 1 -5700
+use NMOS_SUBS NMOS_SUBS_3 1 0 3580 0 1 -13000
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0 1 0 3800 0 1 -9400
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_6 1 0 3800 0 1 -11100
+use NMOS2MET1 NMOS2MET1_3 1 0 6300 0 1 -5700
+use NMOS2MET1 NMOS2MET1_4 1 0 6700 0 1 -5700
+use NMOS_20_5 NMOS_20_5_4 1 0 5300 0 1 -5700
+use NMOS_20_5 NMOS_20_5_5 1 0 6900 0 1 -5700
+use NMOS_SUBS NMOS_SUBS_4 1 0 5440 0 1 -13000
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1 1 0 5300 0 1 -9400
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_2 1 0 6800 0 1 -9400
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7 1 0 5300 0 1 -11100
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8 1 0 6800 0 1 -11100
+use NMOS2MET1 NMOS2MET1_10 1 0 7900 0 1 -5700
+use NMOS_20_5 NMOS_20_5_6 1 0 8500 0 1 -5700
+use NMOS_SUBS NMOS_SUBS_5 1 0 7340 0 1 -13000
+use RES_24K RES_24K_0 0 -1 8050 1 0 -7340
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_3 1 0 8300 0 1 -9400
+use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9 1 0 8300 0 1 -11100
+use NMOS_SUBS NMOS_SUBS_6 1 0 8980 0 1 -13000
+use RES_216K RES_216K_0 0 -1 10358 1 0 -10180
+use NMOS_SUBS NMOS_SUBS_7 1 0 10480 0 1 -13000
+use NMOS2MET1 NMOS2MET1_8 1 0 300 0 1 -1900
+use NMOS2MET1 NMOS2MET1_9 1 0 -100 0 1 -1900
+use RES_100K RES_100K_0 0 -1 18 1 0 342
+use NMOS2MET1 NMOS2MET1_0 1 0 1900 0 1 -1900
+use PMOS2MET1 PMOS2MET1_3 1 0 3100 0 1 600
+use PMOS_20_5 PMOS_20_5_0 1 0 2100 0 1 600
+use PMOS2MET1 PMOS2MET1_4 1 0 4900 0 1 600
+use PMOS_20_5 PMOS_20_5_1 1 0 3900 0 1 600
+use NMOS2MET1 NMOS2MET1_2 1 0 5100 0 1 -1900
+use PMOS2MET1 PMOS2MET1_5 1 0 6700 0 1 600
+use PMOS_20_5 PMOS_20_5_2 1 0 5700 0 1 600
+use NMOS2MET1 NMOS2MET1_1 1 0 8300 0 1 -1900
+use NMOS2MET1 NMOS2MET1_11 1 0 9500 0 1 -1900
+use VDD_CONT VDD_CONT_3 1 0 -300 0 1 5900
+use PMOS2MET1 PMOS2MET1_0 1 0 1900 0 1 4400
+use PMOS_SUBS PMOS_SUBS_0 1 0 2766 0 1 5966
+use VDD_CONT VDD_CONT_0 1 0 1900 0 1 5900
+use PMOS2MET1 PMOS2MET1_1 1 0 3700 0 1 4400
+use PMOS_SUBS PMOS_SUBS_1 1 0 4466 0 1 5966
+use VDD_CONT VDD_CONT_1 1 0 3600 0 1 5900
+use PMOS2MET1 PMOS2MET1_2 1 0 5500 0 1 4400
+use PMOS_SUBS PMOS_SUBS_2 1 0 6266 0 1 5966
+use VDD_CONT VDD_CONT_2 1 0 5400 0 1 5900
+port "VDD" 1 8000 6600 8000 6600 m3
+port "Vref" 5 9924 -1846 10060 -1750 m1
+port "GND" 7 4524 -12502 4746 -12280 m1
+port "En" 3 4028 -1372 4268 -1152 p
+node "VDD" 0 11121.2 8000 6600 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 25848000 32320 0 0 0 0 0 0
+node "m1_3200_n10720#" 0 875.329 3200 -10720 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 626400 3320 0 0 0 0 0 0 0 0 0 0
+node "m1_6460_n5680#" 0 203.926 6460 -5680 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 44800 880 0 0 0 0 0 0 0 0 0 0
+node "m1_2680_n8460#" 3 2499.01 2680 -8460 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1094000 10080 0 0 0 0 0 0 0 0 0 0
+node "m1_3240_n5680#" 0 210.39 3240 -5680 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 48000 920 0 0 0 0 0 0 0 0 0 0
+node "m1_6740_n440#" 4 1772.1 6740 -440 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 502400 8360 0 0 0 0 0 0 0 0 0 0
+node "m1_1920_n1740#" 3 1543.14 1920 -1740 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 504000 7520 0 0 0 0 0 0 0 0 0 0
+node "m1_5520_4480#" 1 273.235 5520 4480 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 230400 3200 0 0 0 0 0 0 0 0 0 0
+node "m1_3720_4500#" 1 258.891 3720 4500 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 227200 3160 0 0 0 0 0 0 0 0 0 0
+node "m1_1920_4500#" 1 377.058 1920 4500 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 227200 3160 0 0 0 0 0 0 0 0 0 0
+node "li_10262_n10620#" 52 1097.64 10262 -10620 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 48400 1100 465200 3184 0 0 0 0 0 0 0 0 0 0
+node "li_7960_n7780#" 55 6127.65 7960 -7780 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 48400 1100 4495600 22780 0 0 0 0 0 0 0 0 0 0
+node "li_7960_n6500#" 52 679.739 7960 -6500 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 48400 1100 94600 1940 0 0 0 0 0 0 0 0 0 0
+node "Vref" 53 1024.84 9924 -1846 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 48400 1100 192000 3280 0 0 0 0 0 0 0 0 0 0
+node "li_n80_n100#" 49 998.701 -80 -100 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 52800 1120 258800 4560 0 0 0 0 0 0 0 0 0 0
+node "li_n80_3840#" 49 1296.12 -80 3840 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 52800 1120 249600 4400 0 0 0 0 0 0 0 0 0 0
+node "a_n1800_n6700#" 1565 14376.8 -1800 -6700 p 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3160000 20800 0 0 25600 640 99200 1560 0 0 0 0 0 0 0 0 0 0
+node "a_n1580_n5680#" 343 2781.38 -1580 -5680 mvndc 0 0 0 0 0 0 0 0 0 0 0 0 3600 240 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 320000 2640 0 0 22000 840 252000 5480 0 0 0 0 0 0 0 0 0 0
+node "GND" 348 36804 4524 -12502 m1 0 0 0 0 0 0 0 0 0 0 0 0 3600 240 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5698000 21400 26251600 56000 0 0 0 0 0 0 0 0 0 0
+node "En" 1938 16433.9 4028 -1372 p 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3640000 24800 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_2100_300#" 1267 8441.96 2100 300 p 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1060000 10600 0 0 27200 960 816000 13560 0 0 0 0 0 0 0 0 0 0
+node "w_1700_4800#" 1900 43740 1700 4800 nw 0 0 0 0 14580000 16200 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "SUB" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "VDD" "li_n80_3840#" 84.1214
+cap "a_2100_300#" "En" 349.669
+cap "li_7960_n6500#" "m1_6460_n5680#" 1.38583
+cap "GND" "a_n1580_n5680#" 134.106
+cap "m1_1920_4500#" "VDD" 101.587
+cap "a_2100_300#" "m1_1920_n1740#" 232.927
+cap "m1_2680_n8460#" "li_7960_n7780#" 8.88889
+cap "a_2100_300#" "m1_6740_n440#" 62.9588
+cap "a_n1580_n5680#" "a_n1800_n6700#" 126.256
+cap "w_1700_4800#" "m1_3720_4500#" 528.545
+cap "m1_2680_n8460#" "GND" 55.7269
+cap "m1_2680_n8460#" "a_n1800_n6700#" 216.96
+cap "w_1700_4800#" "m1_5520_4480#" 524.378
+cap "a_2100_300#" "li_n80_n100#" 249.122
+cap "a_n1800_n6700#" "m1_3240_n5680#" 4.36597
+cap "li_7960_n6500#" "li_7960_n7780#" 8.66977
+cap "En" "m1_1920_n1740#" 165.104
+cap "En" "m1_6740_n440#" 251.385
+cap "m1_6740_n440#" "Vref" 1.45455
+cap "w_1700_4800#" "VDD" 3393.02
+cap "m1_3720_4500#" "VDD" 101.587
+cap "En" "li_n80_n100#" 169.553
+cap "li_7960_n7780#" "m1_3200_n10720#" 54.2979
+cap "GND" "li_7960_n7780#" 2348.39
+cap "m1_2680_n8460#" "m1_3240_n5680#" 2.14634
+cap "VDD" "m1_5520_4480#" 101.676
+cap "w_1700_4800#" "m1_1920_4500#" 410.378
+cap "GND" "m1_3200_n10720#" 136.67
+cap "GND" "li_10262_n10620#" 74.1609
+cap "m1_2680_n8460#" "m1_6460_n5680#" 1.61963
+cap "GND" "a_n1800_n6700#" 361.256
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Emitter" 21.2979
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Collector" 650.498
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Emitter" 664.179
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_6/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_6/Emitter" 507.858
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7/Collector" 151.032
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9/Emitter" 8.63284
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9/Emitter" 8.63284
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9/Emitter" 262.537
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9/Collector" 4.15559
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Emitter" 4.5779
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" 5.95642
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" 14.3332
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" 465.912
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" 22.5987
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" 20.2786
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Emitter" 646.401
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0/Emitter" 525.009
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1/Collector" 247.27
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9/Emitter" 6.20105
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_2/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_2/Collector" 73.8563
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_2/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9/Emitter" 24.6858
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9/Emitter" 6.20105
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_2/Collector" 215.694
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_3/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9/Emitter" 3.87495
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" 154.66
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" "a_n1800_n6700#" 0.763989
+cap "a_n1800_n6700#" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" 1.9156
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Emitter" 27.6958
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Emitter" 3.75814
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" 437.426
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" "a_n1800_n6700#" 1.90924
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" 11.5957
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" 3.32881
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" 925.396
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0/Collector" "a_n1800_n6700#" 1.21161
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0/Collector" 702.032
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1/Collector" 1354.95
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_2/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_2/Collector" 298.242
+cap "NMOS_20_5_0/a_0_n100#" "NMOS_20_1_0/a_n700_100#" 11.4286
+cap "NMOS_20_1_0/a_n700_100#" "NMOS_20_5_1/a_0_n100#" 0.164314
+cap "NMOS_20_5_2/a_0_n100#" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Base" 0.0506588
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" "NMOS_20_5_2/a_0_n100#" -0.0795907
+cap "NMOS_20_5_2/a_0_n100#" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" 0.225098
+cap "NMOS2MET1_13/a_20_20#" "NMOS_20_5_2/a_0_n100#" 0.264674
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0/Base" "NMOS_20_5_4/a_0_n100#" 0.0332503
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" "NMOS_20_5_4/a_0_n100#" 0.564027
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Base" "NMOS_20_5_4/a_0_n100#" 0.116811
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" 0.716262
+cap "NMOS_20_5_4/a_0_n100#" "NMOS_20_5_3/a_n200_0#" 0.615688
+cap "NMOS_20_5_3/a_0_n100#" "NMOS_20_5_4/a_0_n100#" 5.48571
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0/Base" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" 1.12475
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" 6.13534
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" "NMOS_20_5_4/a_0_n100#" -0.382035
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Base" 1.12475
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" 12.1867
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0/Base" "NMOS_20_5_4/a_0_n100#" 0.13422
+cap "NMOS_20_5_4/a_0_n100#" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1/Base" 0.0158417
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" 3.11734
+cap "NMOS_20_5_4/a_0_n100#" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" 0.21764
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0/Base" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" 1.41581
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" "NMOS_20_5_4/a_0_n100#" 0.564027
+cap "NMOS_20_5_4/a_0_n100#" "NMOS_20_5_3/a_0_n100#" 5.94286
+cap "NMOS_20_5_4/a_0_n100#" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0/Collector" 0.292709
+cap "NMOS_20_5_4/a_0_n100#" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1/Base" 0.125341
+cap "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1/Emitter" "NMOS_20_5_5/a_0_n100#" 0.554471
+cap "RES_24K_0/a_840_n20#" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1/Emitter" -3.23157
+cap "NMOS_20_1_0/a_n700_100#" "NMOS_20_1_0/a_n800_200#" 40.3323
+cap "NMOS_20_1_0/a_n700_100#" "NMOS_20_5_0/a_n200_0#" 29.6574
+cap "NMOS_20_5_0/a_0_n100#" "NMOS_20_1_0/a_n700_100#" 1.6
+cap "NMOS_20_1_0/a_n700_100#" "NMOS_20_5_0/a_0_n100#" 13.0286
+cap "NMOS_20_5_1/a_0_n100#" "NMOS_20_1_0/a_n700_100#" 9.32085
+cap "NMOS_20_5_1/a_n200_0#" "NMOS_20_5_1/a_0_n100#" 1.14965
+cap "NMOS_20_1_0/a_n800_200#" "NMOS_20_5_1/a_0_n100#" 1.81384
+cap "NMOS_20_5_1/a_0_n100#" "NMOS_20_5_0/a_0_n100#" 217.211
+cap "NMOS_20_5_1/a_0_n100#" "NMOS_20_5_0/a_1000_0#" 8.29693
+cap "NMOS_20_5_0/a_1000_0#" "NMOS_20_5_1/a_0_n100#" 9.30569
+cap "NMOS_20_5_0/a_0_n100#" "NMOS_20_5_1/a_0_n100#" 1.33333
+cap "NMOS_20_5_1/a_n200_0#" "NMOS_20_5_1/a_0_n100#" 15.5095
+cap "NMOS2MET1_13/a_20_20#" "NMOS_20_5_1/a_0_n100#" 110.502
+cap "NMOS_20_5_2/a_0_n100#" "NMOS2MET1_13/a_20_20#" 50.2844
+cap "NMOS2MET1_13/a_20_20#" "NMOS_20_5_0/a_1000_0#" 1.14965
+cap "NMOS_20_5_2/a_0_n100#" "NMOS_20_5_3/a_n200_0#" 5.94375
+cap "NMOS2MET1_13/a_20_20#" "NMOS_20_5_1/a_n200_0#" 2.09314
+cap "NMOS_20_5_2/a_0_n100#" "NMOS_20_5_1/a_0_n100#" 3.31001
+cap "NMOS_20_5_3/a_n200_0#" "NMOS_20_5_4/a_0_n100#" 98.5889
+cap "NMOS_20_5_3/a_0_n100#" "NMOS_20_5_3/a_n200_0#" 88.5442
+cap "NMOS_20_5_3/a_n200_0#" "NMOS_20_5_3/a_1000_0#" 5.59785
+cap "NMOS_20_5_3/a_0_n100#" "NMOS_20_5_4/a_0_n100#" 8.15238
+cap "NMOS_20_5_3/a_0_n100#" "NMOS_20_5_3/a_1000_0#" 110.502
+cap "NMOS_20_5_3/a_n200_0#" "NMOS_20_5_3/a_1000_0#" 5.59785
+cap "NMOS_20_5_3/a_0_n100#" "NMOS_20_5_4/a_0_n100#" 8.60952
+cap "NMOS_20_5_3/a_1000_0#" "NMOS_20_5_4/a_0_n100#" 23.2656
+cap "NMOS_20_5_4/a_n200_0#" "NMOS_20_5_3/a_1000_0#" 18.0644
+cap "NMOS_20_5_5/a_n200_0#" "NMOS_20_5_3/a_1000_0#" 4.01038
+cap "NMOS_20_5_5/a_n200_0#" "NMOS_20_5_4/a_0_n100#" 88.5442
+cap "NMOS_20_5_5/a_n200_0#" "NMOS_20_5_5/a_0_n100#" 88.5442
+cap "NMOS_20_5_4/a_n200_0#" "NMOS_20_5_5/a_n200_0#" 2.09314
+cap "NMOS_20_5_5/a_n200_0#" "NMOS_20_5_3/a_1000_0#" 4.01038
+cap "RES_24K_0/a_840_n20#" "NMOS_20_5_5/a_n200_0#" 5.97811
+cap "NMOS_20_5_4/a_0_n100#" "NMOS_20_5_5/a_0_n100#" 2.66667
+cap "NMOS_20_5_6/a_0_n100#" "RES_24K_0/a_840_n20#" 21.318
+cap "NMOS_20_5_5/a_n200_0#" "RES_24K_0/a_840_n20#" 5.97811
+cap "NMOS_20_5_5/a_0_n100#" "RES_24K_0/a_n440_n20#" 0.198076
+cap "NMOS_20_5_5/a_0_n100#" "RES_24K_0/a_840_n20#" 106.975
+cap "RES_24K_0/a_840_n20#" "NMOS_20_5_6/a_n200_0#" 18.0644
+cap "NMOS_20_5_6/a_0_n100#" "NMOS_20_5_5/a_0_n100#" 1.33333
+cap "NMOS_20_5_6/a_1000_0#" "RES_24K_0/a_840_n20#" 1.14965
+cap "NMOS_20_5_6/a_0_n100#" "NMOS_20_5_5/a_0_n100#" 1.33333
+cap "NMOS_20_5_6/a_0_n100#" "RES_24K_0/a_840_n20#" 0.46128
+cap "NMOS2MET1_11/a_20_20#" "NMOS_20_5_6/a_0_n100#" 13.2318
+cap "NMOS_20_5_0/a_0_n100#" "NMOS_20_1_0/a_n700_100#" 1.6
+cap "NMOS_20_5_0/a_n200_0#" "RES_100K_0/a_n440_n20#" 2.09314
+cap "NMOS_20_5_0/a_0_n100#" "NMOS2MET1_8/a_20_20#" 0.580052
+cap "NMOS_20_5_0/a_0_n100#" "RES_100K_0/a_n440_n20#" 111.152
+cap "NMOS_20_5_0/a_0_n100#" "NMOS_20_1_0/a_n700_100#" 1.6
+cap "NMOS_20_1_0/a_n500_200#" "RES_100K_0/a_n440_n20#" 0.612044
+cap "NMOS_20_1_0/a_n700_100#" "RES_100K_0/a_n440_n20#" 0.523279
+cap "NMOS_20_5_0/a_0_n100#" "NMOS_20_5_1/a_0_n100#" 1.33333
+cap "PMOS_20_5_0/a_0_n100#" "NMOS_20_5_0/a_0_n100#" 3.56841
+cap "NMOS_20_5_1/a_0_n100#" "RES_100K_0/a_n440_n20#" 0.448283
+cap "RES_100K_0/a_n440_n20#" "NMOS_20_5_0/a_0_n100#" 2.11803
+cap "PMOS_20_5_0/a_0_n100#" "NMOS_20_5_1/a_1000_0#" 2.09314
+cap "RES_100K_0/a_n440_n20#" "PMOS_20_5_0/a_0_n100#" 49.0523
+cap "NMOS_20_5_1/a_0_n100#" "NMOS_20_5_0/a_0_n100#" 36.5333
+cap "PMOS_20_5_0/a_0_n100#" "NMOS2MET1_0/a_20_20#" 4.23742
+cap "NMOS_20_5_1/a_0_n100#" "PMOS_20_5_0/a_0_n100#" 108.786
+cap "PMOS_20_5_0/a_1000_0#" "PMOS_20_5_1/a_0_n100#" 4.23742
+cap "PMOS_20_5_0/a_1000_0#" "NMOS_20_5_3/a_n200_0#" 1.14965
+cap "NMOS_20_5_3/a_0_n100#" "NMOS_20_5_2/a_0_n100#" 27.2
+cap "PMOS_20_5_0/a_1000_0#" "NMOS_20_5_2/a_1000_0#" 2.09314
+cap "NMOS_20_5_2/a_0_n100#" "NMOS_20_5_1/a_0_n100#" 2.66667
+cap "PMOS_20_5_1/w_n400_n200#" "NMOS_20_5_3/a_0_n100#" 0.58966
+cap "NMOS_20_5_3/a_0_n100#" "NMOS_20_5_1/a_0_n100#" 4.8
+cap "PMOS_20_5_0/a_1000_0#" "NMOS_20_5_2/a_0_n100#" 110.502
+cap "PMOS_20_5_0/a_1000_0#" "NMOS_20_5_1/a_1000_0#" 18.0644
+cap "NMOS_20_5_3/a_0_n100#" "PMOS_20_5_0/a_1000_0#" 3.30234
+cap "PMOS_20_5_0/a_1000_0#" "NMOS_20_5_1/a_0_n100#" 22.0894
+cap "NMOS_20_5_3/a_0_n100#" "NMOS_20_5_2/a_0_n100#" 15.4667
+cap "NMOS_20_5_5/a_0_n100#" "PMOS_20_5_2/a_0_n100#" 25.6888
+cap "NMOS_20_5_3/a_n200_0#" "PMOS_20_5_2/a_0_n100#" 1.14965
+cap "NMOS_20_5_5/a_0_n100#" "NMOS_20_5_4/a_0_n100#" 13.8667
+cap "PMOS_20_5_2/a_0_n100#" "NMOS_20_5_4/a_1000_0#" 2.09314
+cap "NMOS_20_5_3/a_1000_0#" "PMOS_20_5_2/a_0_n100#" 18.0644
+cap "NMOS_20_5_4/a_0_n100#" "PMOS_20_5_2/a_0_n100#" 108.786
+cap "PMOS_20_5_2/a_0_n100#" "NMOS_20_5_5/a_n200_0#" 1.14965
+cap "NMOS_20_5_5/a_0_n100#" "NMOS_20_5_4/a_0_n100#" 31.4667
+cap "NMOS_20_5_5/a_0_n100#" "PMOS_20_5_2/w_n400_n200#" 0.412762
+cap "NMOS2MET1_1/a_20_20#" "NMOS_20_5_6/a_0_n100#" 23.3788
+cap "NMOS2MET1_1/a_20_20#" "NMOS_20_5_5/a_1000_0#" 18.0644
+cap "NMOS_20_5_6/a_0_n100#" "PMOS_20_5_2/w_n400_n200#" 0.176898
+cap "NMOS2MET1_1/a_20_20#" "NMOS_20_5_5/a_n200_0#" 1.14965
+cap "NMOS_20_5_6/a_0_n100#" "NMOS2MET1_1/a_20_20#" 111.002
+cap "NMOS2MET1_11/a_20_20#" "NMOS2MET1_1/a_20_20#" 11.8875
+cap "NMOS_20_5_6/a_0_n100#" "NMOS2MET1_11/a_20_20#" 88.5442
+cap "NMOS_20_5_6/a_0_n100#" "NMOS2MET1_11/a_20_20#" 1.70732
+cap "PMOS_20_5_0/a_1000_0#" "NMOS_20_5_3/a_0_n100#" 1.77636e-15
+cap "PMOS_20_5_1/a_0_n100#" "PMOS_20_5_1/w_n400_n200#" 129.285
+cap "PMOS_20_5_0/a_1000_0#" "NMOS_20_5_2/a_0_n100#" 5.87466
+cap "PMOS_20_5_1/a_0_n100#" "PMOS_20_5_0/a_n200_0#" 9.21696
+cap "PMOS_20_5_1/a_0_n100#" "PMOS_20_5_0/a_1000_0#" 6.85124
+cap "NMOS_20_5_2/a_0_n100#" "PMOS_20_5_0/a_1000_0#" 2.76455
+cap "NMOS_20_5_2/a_1000_0#" "PMOS_20_5_0/a_1000_0#" 1.3672
+cap "PMOS_20_5_1/a_n200_0#" "PMOS_20_5_0/a_1000_0#" 8.63308
+cap "PMOS_20_5_2/w_n400_n200#" "PMOS_20_5_2/a_0_n100#" 341.107
+cap "PMOS_20_5_2/w_n400_n200#" "PMOS_20_5_0/a_1000_0#" 117.637
+cap "PMOS_20_5_0/a_n200_0#" "PMOS_20_5_0/a_1000_0#" 2.09314
+cap "PMOS_20_5_2/a_0_n100#" "PMOS_20_5_0/a_1000_0#" 111.29
+cap "PMOS_20_5_2/w_n400_n200#" "PMOS_20_5_2/a_0_n100#" 433.672
+cap "PMOS_20_5_1/a_n200_0#" "PMOS_20_5_2/a_0_n100#" 2.09314
+cap "PMOS_20_5_2/a_0_n100#" "PMOS_20_5_2/a_n200_0#" 8.63308
+cap "NMOS2MET1_1/a_20_20#" "PMOS_20_5_2/a_0_n100#" 88.5442
+cap "NMOS_20_5_5/a_0_n100#" "NMOS2MET1_1/a_20_20#" 0.612415
+cap "PMOS_20_5_2/w_n400_n200#" "PMOS_20_5_2/a_0_n100#" 204.986
+cap "NMOS2MET1_1/a_20_20#" "NMOS_20_5_5/a_n200_0#" 1.05457
+cap "PMOS_20_5_2/w_n400_n200#" "NMOS2MET1_1/a_20_20#" 92.194
+cap "PMOS_20_5_2/a_n200_0#" "NMOS2MET1_1/a_20_20#" 2.09314
+cap "NMOS_20_5_5/a_1000_0#" "NMOS2MET1_1/a_20_20#" 1.31821
+cap "NMOS2MET1_1/a_20_20#" "NMOS_20_5_6/a_0_n100#" 7.04277
+cap "PMOS_20_5_2/w_n400_n200#" "NMOS2MET1_1/a_20_20#" 3.79595
+cap "PMOS_20_5_0/a_0_n100#" "VDD_CONT_1/m1_0_0#" 196.562
+cap "VDD_CONT_1/m1_0_0#" "PMOS_20_5_0/a_1000_0#" 2.09314
+cap "PMOS_20_5_0/a_0_n100#" "PMOS_20_5_1/a_0_n100#" 2
+cap "VDD_CONT_2/m1_0_0#" "PMOS_20_5_0/a_1000_0#" 8.63308
+cap "VDD_CONT_2/m1_0_0#" "PMOS_20_5_1/a_1000_0#" 2.09314
+cap "VDD_CONT_2/m1_0_0#" "PMOS_20_5_0/a_0_n100#" 55.721
+cap "VDD_CONT_2/m1_0_0#" "PMOS_20_5_1/a_0_n100#" 147.939
+cap "PMOS_20_5_1/a_0_n100#" "VDD_CONT_2/m1_0_0#" 106.351
+cap "PMOS_20_5_1/a_0_n100#" "PMOS_20_5_2/a_0_n100#" 1
+cap "VDD_CONT_2/m1_0_0#" "PMOS_20_5_1/a_1000_0#" 8.63308
+cap "PMOS_20_5_2/a_0_n100#" "PMOS_20_5_1/a_0_n100#" 1
+cap "PMOS_20_5_2/a_0_n100#" "VDD_CONT_2/m1_0_0#" 238.787
+cap "VDD_CONT_2/m1_0_0#" "PMOS_20_5_2/a_1000_0#" 2.09314
+cap "VDD_CONT_1/m1_0_0#" "PMOS_20_5_0/a_0_n100#" 28.6095
+cap "PMOS_20_5_0/a_1000_0#" "VDD_CONT_2/m1_0_0#" 3.96289
+cap "PMOS_20_5_1/a_0_n100#" "VDD_CONT_2/m1_0_0#" 11.9857
+cap "PMOS_20_5_0/a_0_n100#" "VDD_CONT_2/m1_0_0#" 16.993
+cap "PMOS_20_5_1/a_1000_0#" "VDD_CONT_2/m1_0_0#" 3.12193
+cap "PMOS_20_5_1/a_0_n100#" "VDD_CONT_2/m1_0_0#" 32.9987
+cap "PMOS_20_5_2/a_1000_0#" "VDD_CONT_2/m1_0_0#" 3.12193
+cap "PMOS_20_5_2/a_0_n100#" "VDD_CONT_2/m1_0_0#" 44.9844
+merge "PMOS_SUBS_2/SUB" "VDD_CONT_2/SUB" -21635.5 0 0 0 0 0 0 0 0 0 0 0 0 -29200 -880 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1477038 -37875 -4657600 -34840 0 0 0 0 0 0 0 0 0 0
+merge "VDD_CONT_2/SUB" "PMOS_SUBS_1/SUB"
+merge "PMOS_SUBS_1/SUB" "VDD_CONT_1/SUB"
+merge "VDD_CONT_1/SUB" "VDD_CONT_0/SUB"
+merge "VDD_CONT_0/SUB" "PMOS_SUBS_0/SUB"
+merge "PMOS_SUBS_0/SUB" "VDD_CONT_3/SUB"
+merge "VDD_CONT_3/SUB" "PMOS2MET1_2/SUB"
+merge "PMOS2MET1_2/SUB" "PMOS2MET1_1/SUB"
+merge "PMOS2MET1_1/SUB" "PMOS2MET1_0/SUB"
+merge "PMOS2MET1_0/SUB" "PMOS2MET1_5/SUB"
+merge "PMOS2MET1_5/SUB" "PMOS_20_5_2/SUB"
+merge "PMOS_20_5_2/SUB" "PMOS2MET1_4/SUB"
+merge "PMOS2MET1_4/SUB" "PMOS_20_5_1/SUB"
+merge "PMOS_20_5_1/SUB" "PMOS2MET1_3/SUB"
+merge "PMOS2MET1_3/SUB" "PMOS_20_5_0/SUB"
+merge "PMOS_20_5_0/SUB" "RES_100K_0/SUB"
+merge "RES_100K_0/SUB" "NMOS2MET1_11/SUB"
+merge "NMOS2MET1_11/SUB" "NMOS2MET1_1/SUB"
+merge "NMOS2MET1_1/SUB" "NMOS2MET1_2/SUB"
+merge "NMOS2MET1_2/SUB" "NMOS2MET1_0/SUB"
+merge "NMOS2MET1_0/SUB" "NMOS2MET1_8/SUB"
+merge "NMOS2MET1_8/SUB" "NMOS2MET1_9/SUB"
+merge "NMOS2MET1_9/SUB" "NMOS_20_5_6/SUB"
+merge "NMOS_20_5_6/SUB" "NMOS2MET1_10/SUB"
+merge "NMOS2MET1_10/SUB" "NMOS_20_5_5/SUB"
+merge "NMOS_20_5_5/SUB" "NMOS2MET1_4/SUB"
+merge "NMOS2MET1_4/SUB" "NMOS2MET1_3/SUB"
+merge "NMOS2MET1_3/SUB" "NMOS_20_5_4/SUB"
+merge "NMOS_20_5_4/SUB" "NMOS2MET1_12/SUB"
+merge "NMOS2MET1_12/SUB" "NMOS_20_5_3/SUB"
+merge "NMOS_20_5_3/SUB" "NMOS2MET1_6/SUB"
+merge "NMOS2MET1_6/SUB" "NMOS2MET1_5/SUB"
+merge "NMOS2MET1_5/SUB" "NMOS_20_5_2/SUB"
+merge "NMOS_20_5_2/SUB" "NMOS2MET1_14/SUB"
+merge "NMOS2MET1_14/SUB" "NMOS2MET1_13/SUB"
+merge "NMOS2MET1_13/SUB" "NMOS2MET1_13/a_20_20#"
+merge "NMOS2MET1_13/a_20_20#" "NMOS_20_5_1/a_1000_0#"
+merge "NMOS_20_5_1/a_1000_0#" "NMOS_20_5_1/SUB"
+merge "NMOS_20_5_1/SUB" "NMOS_20_5_0/SUB"
+merge "NMOS_20_5_0/SUB" "NMOS_20_1_0/SUB"
+merge "NMOS_20_1_0/SUB" "NMOS_20_1_0/a_n800_200#"
+merge "NMOS_20_1_0/a_n800_200#" "NMOS2MET1_7/SUB"
+merge "NMOS2MET1_7/SUB" "RES_24K_0/SUB"
+merge "RES_24K_0/SUB" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9/Base"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9/Base" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_3/Base"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_3/Base" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_3/Collector"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_3/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8/Base"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8/Base" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_2/Base"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_2/Base" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_2/Collector"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_2/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7/Base"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7/Base" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1/Collector"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1/Base"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1/Base" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_6/Base"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_6/Base" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0/Collector"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0/Base"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0/Base" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Base"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Base" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Base"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Base" "NMOS_SUBS_7/a_0_0#"
+merge "NMOS_SUBS_7/a_0_0#" "RES_216K_0/SUB"
+merge "RES_216K_0/SUB" "NMOS_SUBS_6/a_0_0#"
+merge "NMOS_SUBS_6/a_0_0#" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9/Collector"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9/Collector" "NMOS_SUBS_5/a_0_0#"
+merge "NMOS_SUBS_5/a_0_0#" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8/Collector"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8/Collector" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7/Collector"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7/Collector" "NMOS_SUBS_4/a_0_0#"
+merge "NMOS_SUBS_4/a_0_0#" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_6/Collector"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_6/Collector" "NMOS_SUBS_3/a_0_0#"
+merge "NMOS_SUBS_3/a_0_0#" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Collector"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Collector" "NMOS_SUBS_2/a_0_0#"
+merge "NMOS_SUBS_2/a_0_0#" "NMOS_SUBS_1/a_0_0#"
+merge "NMOS_SUBS_1/a_0_0#" "NMOS_SUBS_0/a_0_0#"
+merge "NMOS_SUBS_0/a_0_0#" "SUB"
+merge "SUB" "GND"
+merge "NMOS_20_5_5/a_n200_0#" "NMOS_20_5_4/a_1000_0#" -555.633 0 0 0 0 0 0 0 0 0 0 0 0 -51200 -1280 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -12800 -800 0 0 0 0 0 0 0 0 0 0
+merge "NMOS_20_5_4/a_1000_0#" "NMOS2MET1_4/a_20_20#"
+merge "NMOS2MET1_4/a_20_20#" "NMOS2MET1_3/a_20_20#"
+merge "NMOS2MET1_3/a_20_20#" "m1_6460_n5680#"
+merge "PMOS_SUBS_2/a_0_0#" "VDD_CONT_2/m1_0_0#" -41051.4 0 0 0 0 -7560000 -31200 0 0 0 0 0 0 0 0 -76800 -1920 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -25404 -554 -63200 -2960 0 0 -4497800 -27642 0 0 0 0 0 0
+merge "VDD_CONT_2/m1_0_0#" "PMOS2MET1_2/a_20_20#"
+merge "PMOS2MET1_2/a_20_20#" "m1_5520_4480#"
+merge "m1_5520_4480#" "PMOS_20_5_2/a_n200_0#"
+merge "PMOS_20_5_2/a_n200_0#" "PMOS_SUBS_1/a_0_0#"
+merge "PMOS_SUBS_1/a_0_0#" "VDD_CONT_1/m1_0_0#"
+merge "VDD_CONT_1/m1_0_0#" "PMOS2MET1_1/a_20_20#"
+merge "PMOS2MET1_1/a_20_20#" "m1_3720_4500#"
+merge "m1_3720_4500#" "PMOS_20_5_1/a_n200_0#"
+merge "PMOS_20_5_1/a_n200_0#" "VDD_CONT_0/m1_0_0#"
+merge "VDD_CONT_0/m1_0_0#" "PMOS2MET1_0/a_20_20#"
+merge "PMOS2MET1_0/a_20_20#" "m1_1920_4500#"
+merge "m1_1920_4500#" "PMOS_20_5_0/a_n200_0#"
+merge "PMOS_20_5_0/a_n200_0#" "PMOS_SUBS_0/a_0_0#"
+merge "PMOS_SUBS_0/a_0_0#" "VDD_CONT_3/m1_0_0#"
+merge "VDD_CONT_3/m1_0_0#" "VDD"
+merge "VDD" "RES_100K_0/a_3500_n20#"
+merge "RES_100K_0/a_3500_n20#" "li_n80_3840#"
+merge "li_n80_3840#" "PMOS_20_5_2/w_n400_n200#"
+merge "PMOS_20_5_2/w_n400_n200#" "w_1700_4800#"
+merge "w_1700_4800#" "PMOS_20_5_1/w_n400_n200#"
+merge "PMOS_20_5_1/w_n400_n200#" "PMOS_20_5_0/w_n400_n200#"
+merge "PMOS_20_5_0/a_1000_0#" "PMOS2MET1_3/a_20_20#" -2388.1 0 0 0 0 0 0 0 0 0 0 0 0 -51200 -1280 -25600 -640 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -4400 0 0 0 0 -25600 -1280 0 0 0 0 0 0 0 0 0 0
+merge "PMOS2MET1_3/a_20_20#" "NMOS2MET1_0/a_20_20#"
+merge "NMOS2MET1_0/a_20_20#" "m1_1920_n1740#"
+merge "m1_1920_n1740#" "NMOS_20_5_4/a_0_n100#"
+merge "NMOS_20_5_4/a_0_n100#" "NMOS_20_5_2/a_0_n100#"
+merge "NMOS_20_5_2/a_0_n100#" "NMOS_20_5_2/a_n200_0#"
+merge "NMOS_20_5_2/a_n200_0#" "NMOS2MET1_14/a_20_20#"
+merge "NMOS2MET1_14/a_20_20#" "NMOS_20_1_0/a_n700_100#"
+merge "NMOS_20_1_0/a_n700_100#" "a_n1800_n6700#"
+merge "NMOS_20_5_3/a_n200_0#" "NMOS2MET1_6/a_20_20#" -573.429 0 0 0 0 0 0 0 0 0 0 0 0 -51200 -1280 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -16000 -840 0 0 0 0 0 0 0 0 0 0
+merge "NMOS2MET1_6/a_20_20#" "NMOS_20_5_2/a_1000_0#"
+merge "NMOS_20_5_2/a_1000_0#" "NMOS2MET1_5/a_20_20#"
+merge "NMOS2MET1_5/a_20_20#" "m1_3240_n5680#"
+merge "RES_216K_0/a_n440_n20#" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9/Emitter" -801.959 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -45760 -1088 -22000 -910 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9/Emitter" "li_10262_n10620#"
+merge "PMOS_20_5_2/a_0_n100#" "PMOS_20_5_1/a_1000_0#" -4682.07 0 0 0 0 0 0 0 0 0 0 0 0 -51200 -1280 -25600 -640 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -300000 -6600 0 0 0 0 -20400 -1160 0 0 0 0 0 0 0 0 0 0
+merge "PMOS_20_5_1/a_1000_0#" "PMOS2MET1_4/a_20_20#"
+merge "PMOS2MET1_4/a_20_20#" "PMOS_20_5_1/a_0_n100#"
+merge "PMOS_20_5_1/a_0_n100#" "PMOS_20_5_0/a_0_n100#"
+merge "PMOS_20_5_0/a_0_n100#" "NMOS2MET1_2/a_20_20#"
+merge "NMOS2MET1_2/a_20_20#" "NMOS_20_5_4/a_n200_0#"
+merge "NMOS_20_5_4/a_n200_0#" "NMOS2MET1_8/a_20_20#"
+merge "NMOS2MET1_8/a_20_20#" "a_2100_300#"
+merge "a_2100_300#" "NMOS_20_5_1/a_n200_0#"
+merge "RES_216K_0/a_7580_n20#" "NMOS2MET1_11/a_20_20#" -603.351 0 0 0 0 0 0 0 0 0 0 0 0 -25600 -640 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -47520 -1096 -12800 -480 0 0 0 0 0 0 0 0 0 0
+merge "NMOS2MET1_11/a_20_20#" "Vref"
+merge "Vref" "NMOS_20_5_6/a_1000_0#"
+merge "RES_24K_0/a_n440_n20#" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_3/Emitter" -7032.55 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -48400 -1100 -697100 -18450 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_3/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_2/Emitter"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_2/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1/Emitter"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0/Emitter"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8/Emitter"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7/Emitter"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7/Emitter" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_6/Emitter"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_6/Emitter" "li_7960_n7780#"
+merge "li_7960_n7780#" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Emitter"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5/Emitter" "m1_3200_n10720#"
+merge "PMOS_20_5_2/a_1000_0#" "PMOS2MET1_5/a_20_20#" -688.555 0 0 0 0 0 0 0 0 0 0 0 0 -25600 -640 -25600 -640 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -22400 -880 0 0 0 0 0 0 0 0 0 0
+merge "PMOS2MET1_5/a_20_20#" "NMOS2MET1_1/a_20_20#"
+merge "NMOS2MET1_1/a_20_20#" "m1_6740_n440#"
+merge "m1_6740_n440#" "NMOS_20_5_6/a_n200_0#"
+merge "NMOS_20_5_6/a_0_n100#" "NMOS_20_5_5/a_0_n100#" -2259.57 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7600 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "NMOS_20_5_5/a_0_n100#" "NMOS_20_5_3/a_0_n100#"
+merge "NMOS_20_5_3/a_0_n100#" "NMOS_20_5_0/a_0_n100#"
+merge "NMOS_20_5_0/a_0_n100#" "En"
+merge "NMOS_20_5_3/a_1000_0#" "NMOS2MET1_12/a_20_20#" -967.17 0 0 0 0 0 0 0 0 0 0 0 0 -25600 -640 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -33100 -1710 0 0 0 0 0 0 0 0 0 0
+merge "NMOS2MET1_12/a_20_20#" "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter"
+merge "sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter" "m1_2680_n8460#"
+merge "RES_100K_0/a_n440_n20#" "NMOS2MET1_9/a_20_20#" -622.622 0 0 0 0 0 0 0 0 0 0 0 0 -25600 -640 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -48180 -1096 -14000 -480 0 0 0 0 0 0 0 0 0 0
+merge "NMOS2MET1_9/a_20_20#" "li_n80_n100#"
+merge "li_n80_n100#" "NMOS_20_5_0/a_1000_0#"
+merge "NMOS_20_5_1/a_0_n100#" "NMOS_20_5_0/a_n200_0#" -1112.5 0 0 0 0 0 0 0 0 0 0 0 0 -29200 -880 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2000 0 0 0 0 -16400 -560 0 0 0 0 0 0 0 0 0 0
+merge "NMOS_20_5_0/a_n200_0#" "NMOS_20_1_0/a_n500_200#"
+merge "NMOS_20_1_0/a_n500_200#" "NMOS2MET1_7/a_20_20#"
+merge "NMOS2MET1_7/a_20_20#" "a_n1580_n5680#"
+merge "NMOS2MET1_10/a_20_20#" "NMOS_20_5_5/a_1000_0#" -621.362 0 0 0 0 0 0 0 0 0 0 0 0 -25600 -640 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -48400 -1100 -6600 -340 0 0 0 0 0 0 0 0 0 0
+merge "NMOS_20_5_5/a_1000_0#" "RES_24K_0/a_840_n20#"
+merge "RES_24K_0/a_840_n20#" "li_7960_n6500#"
