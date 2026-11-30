@@ -153,7 +153,6 @@ Files: [layout netlist](Files/BGR_layout_LVS.spice) | [schematic netlist](Files/
 > Some necessary edits were made to the generated netlists so that simulation and LVS run correctly. **They only fix units and formatting. They do not change the circuit.**
 
 - **Resistor lengths × 0.005.** Magic writes lengths in layout units (1 unit = 0.005 µm). `.option scale=0.005u` converts the transistor sizes, but ngspice does not apply it to the length of the Sky130 resistors. So the three resistor lengths were multiplied by 0.005 by hand (to µm). Without this the resistors were about 200× too large and Vref came out in the mV range instead of 1.2 V. After the fix they match the schematic values (24 kΩ, 100 kΩ, 216 kΩ).
-- **`.option scale` is placed before `.lib`**, otherwise ngspice cannot find the transistor models.
 - **`**FLOATING` tags removed** from the extracted capacitors. They have no electrical meaning and ngspice cannot parse them. The capacitors themselves were kept.
 - **Testbench added** (supplies, enable, load, temperature sweep), since the extracted netlist has none.
 
