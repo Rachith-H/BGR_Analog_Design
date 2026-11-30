@@ -1,0 +1,69 @@
+* NGSPICE file created from BGR_layout.ext - technology: sky130A
+
+.subckt sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 Emitter Collector Base m=1
+X0 Collector Base Emitter sky130_fd_pr__pnp_05v5_W3p40L3p40
+**devattr s=462400,2720
+.ends
+
+.subckt NMOS_20_5 a_0_n100# a_n200_0# SUB a_1000_0#
+X0 a_1000_0# a_0_n100# a_n200_0# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=20 pd=42 as=20 ps=42 w=20 l=5
+.ends
+
+.subckt RES_24K a_840_n20# SUB a_n440_n20#
+X0 a_n440_n20# a_840_n20# SUB sky130_fd_pr__res_xhigh_po_0p35 l=4.36
+.ends
+
+.subckt NMOS_20_1 a_n800_200# SUB a_n700_100# a_n500_200#
+X0 a_n500_200# a_n700_100# a_n800_200# SUB sky130_fd_pr__nfet_g5v0d10v5 ad=10 pd=41 as=10 ps=41 w=20 l=1
+.ends
+
+.subckt RES_100K a_3500_n20# SUB a_n440_n20#
+X0 a_n440_n20# a_3500_n20# SUB sky130_fd_pr__res_xhigh_po_0p35 l=17.66
+.ends
+
+.subckt PMOS_20_5 a_0_n100# a_n200_0# w_n400_n200# a_1000_0#
+X0 a_1000_0# a_0_n100# a_n200_0# w_n400_n200# sky130_fd_pr__pfet_g5v0d10v5 ad=20 pd=42 as=20 ps=42 w=20 l=5
+.ends
+
+.subckt RES_216K SUB a_7580_n20# a_n440_n20#
+X0 a_n440_n20# a_7580_n20# SUB sky130_fd_pr__res_xhigh_po_0p35 l=38.06
+.ends
+
+.subckt BGR_layout VDD En Vref GND
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter
++ GND GND sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_6 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8/Emitter
++ GND GND sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_5 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8/Emitter
++ GND GND sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_7 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8/Emitter
++ GND GND sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8/Emitter
++ GND GND sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9/Emitter
++ GND GND sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+XNMOS_20_5_0 En a_n1580_n5680# GND li_n80_n100# NMOS_20_5
+XNMOS_20_5_1 a_n1580_n5680# a_2100_300# GND GND NMOS_20_5
+XNMOS_20_5_2 m1_1920_n1740# m1_1920_n1740# GND m1_3240_n5680# NMOS_20_5
+XRES_24K_0 li_7960_n6500# GND sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8/Emitter RES_24K
+XNMOS_20_5_3 En m1_3240_n5680# GND sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_4/Emitter
++ NMOS_20_5
+XNMOS_20_5_4 m1_1920_n1740# a_2100_300# GND m1_6460_n5680# NMOS_20_5
+XNMOS_20_5_5 En m1_6460_n5680# GND li_7960_n6500# NMOS_20_5
+XNMOS_20_5_6 En m1_6740_n440# GND Vref NMOS_20_5
+XNMOS_20_1_0 GND GND m1_1920_n1740# a_n1580_n5680# NMOS_20_1
+XRES_100K_0 VDD GND li_n80_n100# RES_100K
+XPMOS_20_5_0 a_2100_300# VDD VDD m1_1920_n1740# PMOS_20_5
+XPMOS_20_5_2 a_2100_300# VDD VDD m1_6740_n440# PMOS_20_5
+XPMOS_20_5_1 a_2100_300# VDD VDD a_2100_300# PMOS_20_5
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8/Emitter
++ GND GND sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_1 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8/Emitter
++ GND GND sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_2 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8/Emitter
++ GND GND sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+XRES_216K_0 GND Vref sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_9/Emitter RES_216K
+Xsky130_fd_pr__rf_pnp_05v5_W3p40L3p40_3 sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_8/Emitter
++ GND GND sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 m=1
+.ends
+
