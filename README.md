@@ -49,7 +49,7 @@ The `En` pin gates the cascode devices to switch the reference on and off.
 
 ## 2. Working Principle
 
-The Bandgap Reference (BGR) circuit combines the Proportional-to-Absolute-Temperature (PTAT) and Complementary-to-Absolute-Temperature (CTAT) voltage components to generate a temperature-compensated reference voltage.
+The Bandgap Reference (BGR) circuit combines the Proportional to Absolute Temperature (PTAT) and Complementary to Absolute Temperature (CTAT) voltage components to generate a temperature-compensated reference voltage.
 
 The PTAT component increases with temperature, while the CTAT component decreases with temperature. By appropriately scaling and combining these components, their temperature dependencies can be compensated to obtain a relatively temperature-independent reference voltage.
 
